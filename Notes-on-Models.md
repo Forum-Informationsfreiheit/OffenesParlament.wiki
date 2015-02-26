@@ -85,3 +85,14 @@ Without further comment, this is the preliminary list of models we came up with.
 - category
   - _id
   - title  (Regierungsvorlage: Bundes(verfassungs)gesetz, Selbständiger Antrag, Regierungsvorlage: Staatsvertrag, uvm.)
+
+
+
+## Anmerkungen zu den Models
+
+* Wir speichern Schlagwörter dynamisch pro gescraptem Gesetz
+* keyword/description gibt es auf der parl seite nicht. könnte ein
+redaktionelles feld sein, das wir schreiben. ebenso
+category/description.
+* wir speichern zu law & prelaw als status einfach das HTML, das im
+status-feld dort steht & überschreiben geänderte stati einfach.
