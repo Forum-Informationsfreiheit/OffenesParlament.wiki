@@ -15,7 +15,7 @@ Without further comment, this is the preliminary list of models we came up with.
   - description
   - press_releases [F]
   - documents [F]
-  - references
+  - references [F: prelaw]
   - steps [F]
 
 - prelaw
@@ -27,7 +27,7 @@ Without further comment, this is the preliminary list of models we came up with.
   - category [F] (immer Gesetzesentwurf?)
   - description
   - documents[F]
-  - opinions
+  - opinions [F]
   - steps [F]
 
 - opinion
